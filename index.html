@@ -5,46 +5,156 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>إليك - رسائل من 1000 عام</title>
     <link rel="stylesheet" href="styles.css">
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>📜</text></svg>">
 </head>
 <body>
+    <!-- شاشة التحميل -->
+    <div class="loader-screen" id="loaderScreen">
+        <div class="loader-content">
+            <div class="book-icon">📚</div>
+            <h2 class="loader-title">إليك</h2>
+            <p class="loader-subtitle">جارٍ تحميل حكمة ابن حزم...</p>
+            <div class="loader-bar">
+                <div class="loader-progress"></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- العنوان الرئيسي -->
     <div class="header">
+        <div class="header-decoration">✦</div>
         <h1 class="main-title">إليك</h1>
         <p class="subtitle">رسائل من 1000 عام</p>
+        <div class="header-author">الإمام ابن حزم الأندلسي</div>
+        <div class="header-book">من كتاب: الأخلاق والسير في مداواة النفوس</div>
+        <div class="header-decoration">✦</div>
     </div>
 
     <div class="container">
+        <!-- قسم المقدمة -->
         <div class="intro-section">
-            <h2>🌅 بين يدَيّ جوهرة الأندلس</h2>
+            <div class="section-icon">🌅</div>
+            <h2>بين يدَيّ جوهرة الأندلس</h2>
             <p>يُعتبر كتاب "الأخلاق والسير في مداواة النفوس" للإمام ابن حزم الأندلسي من أعمق وأدق ما كُتب في مجال تهذيب النفس ومداوة عللها الأخلاقية. يجمع ابن حزم بين منهج الفقيه الظاهري وبصيرة الحكيم وروح الأديب، ليقدم للقارئ دستورًا نفسيًا وأخلاقيًا يُصلح من شأن الفرد والمجتمع.</p>
-        </div>
-
-        <div class="chatbot-section" id="chatbotSection">
-            <h2 class="chatbot-title">💬 رسالة من ابن حزم</h2>
-            <div class="chat-container">
-                <div class="chat-messages" id="chatMessages">
-                    <div class="message bot">
-                        <p>السلام عليكم، أنا مساعدك لاستكشاف حكمة الإمام ابن حزم الأندلسي. شاركني ما يشغل بالك أو اسألني عن موضوع معين، وسأرشدك إلى اقتباس من الكتاب يفيدك.</p>
-                    </div>
+            
+            <div class="stats-grid">
+                <div class="stat-card">
+                    <div class="stat-number" id="quotesCount">0</div>
+                    <div class="stat-label">اقتباس</div>
                 </div>
-                <div class="loading" id="loadingIndicator">جاري البحث عن الحكمة المناسبة...</div>
-                <div class="chat-input-container">
-                    <input type="text" class="chat-input" id="chatInput" placeholder="اكتب سؤالك أو ما يشغل بالك...">
-                    <button class="send-button" id="sendButton">إرسال</button>
+                <div class="stat-card">
+                    <div class="stat-number">6</div>
+                    <div class="stat-label">موضوعات</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-number">1000+</div>
+                    <div class="stat-label">سنة من الحكمة</div>
                 </div>
             </div>
         </div>
 
+        <!-- قسم المحادثة الذكية -->
+        <div class="chatbot-section" id="chatbotSection">
+            <div class="section-icon">💬</div>
+            <h2 class="chatbot-title">رسالة من ابن حزم</h2>
+            <p class="chatbot-description">شاركنا ما يشغل بالك، وسنرشدك إلى حكمة من كتاب الإمام ابن حزم</p>
+            
+            <div class="chat-container">
+                <div class="chat-messages" id="chatMessages">
+                    <div class="message bot">
+                        <div class="message-avatar">👤</div>
+                        <div class="message-content">
+                            <p>السلام عليكم ورحمة الله وبركاته،</p>
+                            <p>أنا مساعدك لاستكشاف حكمة الإمام ابن حزم الأندلسي. شاركني ما يشغل بالك أو اسألني عن موضوع معين، وسأرشدك إلى اقتباس من الكتاب يفيدك بإذن الله.</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="loading" id="loadingIndicator">
+                    <div class="loading-dots">
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                    </div>
+                    <p>جاري البحث عن الحكمة المناسبة...</p>
+                </div>
+                
+                <div class="chat-input-container">
+                    <input type="text" class="chat-input" id="chatInput" placeholder="اكتب سؤالك أو ما يشغل بالك..." autocomplete="off">
+                    <button class="send-button" id="sendButton">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <line x1="22" y1="2" x2="11" y2="13"></line>
+                            <polygon points="22 2 15 22 11 13 2 9 22 2"></polygon>
+                        </svg>
+                        إرسال
+                    </button>
+                </div>
+            </div>
+            
+            <div class="quick-topics">
+                <p class="quick-topics-title">مواضيع سريعة:</p>
+                <div class="quick-topics-buttons">
+                    <button class="quick-topic-btn" data-topic="العلم">📚 العلم</button>
+                    <button class="quick-topic-btn" data-topic="الصداقة">🤝 الصداقة</button>
+                    <button class="quick-topic-btn" data-topic="المحبة">💖 المحبة</button>
+                    <button class="quick-topic-btn" data-topic="الأخلاق">🧠 الأخلاق</button>
+                    <button class="quick-topic-btn" data-topic="النفس">🩺 النفس</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- عنوان الأقسام -->
+        <div class="sections-header">
+            <div class="section-icon">📖</div>
+            <h2>استكشف موضوعات الكتاب</h2>
+            <p>اضغط على أي موضوع لقراءة الاقتباسات المتعلقة به</p>
+        </div>
+
+        <!-- شبكة الأقسام -->
         <div class="sections-grid" id="sectionsContainer"></div>
+
+        <!-- دعوة للعمل -->
+        <div class="cta-section">
+            <div class="cta-icon">✨</div>
+            <h2>ابدأ رحلتك مع حكمة ابن حزم</h2>
+            <p>استخدم المحادثة الذكية أعلاه للحصول على إجابات مخصصة لأسئلتك</p>
+            <button class="cta-button" id="ctaButton">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path>
+                </svg>
+                ابدأ المحادثة الآن
+            </button>
+        </div>
     </div>
 
-    <div class="floating-chat-button pulse-animation" id="floatingChatButton">
+    <!-- زر المحادثة العائم -->
+    <div class="floating-chat-button pulse-animation" id="floatingChatButton" title="افتح المحادثة">
         <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
             <path d="M20 2H4c-1.1 0-2 .9-2 2v18l4-4h14c1.1 0 2-.9 2-2V4c0-1.1-.9-2-2-2zm0 14H6l-2 2V4h16v12z"/>
         </svg>
+        <span class="notification-badge" id="notificationBadge">جديد</span>
     </div>
 
+    <!-- زر العودة للأعلى -->
+    <button class="scroll-to-top" id="scrollToTop" title="العودة للأعلى">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <polyline points="18 15 12 9 6 15"></polyline>
+        </svg>
+    </button>
+
+    <!-- التذييل -->
     <div class="footer">
+        <div class="footer-decoration">✦ ✦ ✦</div>
         <h2 class="footer-title">من ابن حزم الأندلسي</h2>
+        <p class="footer-subtitle">رحمه الله تعالى (384 - 456 هـ)</p>
+        <div class="footer-quote">
+            "العاقل لا يرى لنفسه ثمناً إلا الجنة"
+        </div>
+        <div class="footer-decoration">✦ ✦ ✦</div>
+        <div class="footer-info">
+            <p>تم تطويره بـ ❤️ لنشر الحكمة والمعرفة</p>
+            <p class="footer-year">© 2026 - جميع الحقوق محفوظة</p>
+        </div>
     </div>
 
     <script src="script.js"></script>
