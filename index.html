@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>إليك - رسائل من 1000 عام</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="header">
+        <h1 class="main-title">إليك</h1>
+        <p class="subtitle">رسائل من 1000 عام</p>
+    </div>
+
+    <div class="container">
+        <div class="intro-section">
+            <h2>🌅 بين يدَيّ جوهرة الأندلس</h2>
+            <p>يُعتبر كتاب "الأخلاق والسير في مداواة النفوس" للإمام ابن حزم الأندلسي من أعمق وأدق ما كُتب في مجال تهذيب النفس ومداوة عللها الأخلاقية. يجمع ابن حزم بين منهج الفقيه الظاهري وبصيرة الحكيم وروح الأديب، ليقدم للقارئ دستورًا نفسيًا وأخلاقيًا يُصلح من شأن الفرد والمجتمع.</p>
+        </div>
+
+        <div class="chatbot-section" id="chatbotSection">
+            <h2 class="chatbot-title">💬 رسالة من ابن حزم</h2>
+            <div class="chat-container">
+                <div class="chat-messages" id="chatMessages">
+                    <div class="message bot">
+                        <p>السلام عليكم، أنا مساعدك لاستكشاف حكمة الإمام ابن حزم الأندلسي. شاركني ما يشغل بالك أو اسألني عن موضوع معين، وسأرشدك إلى اقتباس من الكتاب يفيدك.</p>
+                    </div>
+                </div>
+                <div class="loading" id="loadingIndicator">جاري البحث عن الحكمة المناسبة...</div>
+                <div class="chat-input-container">
+                    <input type="text" class="chat-input" id="chatInput" placeholder="اكتب سؤالك أو ما يشغل بالك...">
+                    <button class="send-button" id="sendButton">إرسال</button>
+                </div>
+            </div>
+        </div>
+
+        <div class="sections-grid" id="sectionsContainer"></div>
+    </div>
+
+    <div class="floating-chat-button pulse-animation" id="floatingChatButton">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+            <path d="M20 2H4c-1.1 0-2 .9-2 2v18l4-4h14c1.1 0 2-.9 2-2V4c0-1.1-.9-2-2-2zm0 14H6l-2 2V4h16v12z"/>
+        </svg>
+    </div>
+
+    <div class="footer">
+        <h2 class="footer-title">من ابن حزم الأندلسي</h2>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
